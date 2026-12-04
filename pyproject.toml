@@ -38,8 +38,8 @@ dev = [
   "pytest-cov==7.1.0",
   "pytest-django==4.14.0",
   "pytest-xdist==3.8.0",
-  "ruff==0.17.4",
-  "ty==0.0.99",
+  "ruff==0.17.6",
+  "ty==1.1.0",
 ]
 
 [build-system]
@@ -84,8 +84,8 @@ python-version = "3.14"
 include = ["tests/**"]
 [tool.ty.overrides.rules]
 invalid-assignment = "ignore"
-invalid-method-override = "ignore"
-unresolved-attribute = "ignore"
+incompatible-method-override = "ignore"
+missing-attribute = "ignore"
 
 [tool.pytest.ini_options]
 addopts = "--cov=jinja_components --cov-report=term-missing --cov-report=xml --no-cov-on-fail"
